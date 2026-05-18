@@ -1,0 +1,46 @@
+{
+    "project_name": "Task6",
+    "version": "1.0.0",
+    "project_id": "{37EC322A-BF5F-43E9-9488-9F65BF03C6C1}",
+    "origin": "The primary repo for Task6 goes here: i.e. http://www.mydomain.com",
+    "license": "What license Task6 uses goes here: i.e. https://opensource.org/licenses/Apache-2.0 Or https://opensource.org/licenses/MIT etc.",
+    "display_name": "Task6",
+    "summary": "A short description of Task6.",
+    "canonical_tags": [
+        "Project"
+    ],
+    "user_tags": [
+        "Task6"
+    ],
+    "icon_path": "preview.png",
+    "engine": "o3de",
+    "external_subdirectories": [
+        "Gem"
+    ],
+    "restricted": "Task6",
+    "gem_names": [
+        "Task6",
+        "Atom",
+        "AudioSystem",
+        "CameraFramework",
+        "DebugDraw",
+        "DiffuseProbeGrid",
+        "EditorPythonBindings",
+        "EMotionFX",
+        "GameState",
+        "ImGui",
+        "LandscapeCanvas",
+        "LyShine",
+        "MiniAudio",
+        "PhysX",
+        "PrimitiveAssets",
+        "PrefabBuilder",
+        "SaveData",
+        "ScriptCanvasPhysics",
+        "ScriptEvents",
+        "StartingPointInput",
+        "TextureAtlas",
+        "WhiteBox",
+        "RemoteTools"
+    ]
+}

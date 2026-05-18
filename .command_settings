@@ -1,0 +1,8 @@
+[export_project]
+project.build.config = release
+archive.output.format = zip
+seedlist.paths = AssetBundling/SeedLists/*.seed
+option.build.assets = True
+option.build.tools = True
+option.default.output.path = build/windows/bin/profile
+
